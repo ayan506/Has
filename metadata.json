@@ -1,0 +1,6 @@
+{
+  "name": "Business Directory & Analytics",
+  "description": "A high-performance local business directory with advanced, real-time analytics dashboard, listing management, and inquiry engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
